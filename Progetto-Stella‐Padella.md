@@ -1,7 +1,7 @@
 Idea Del Gioco
 
 Concetto:
-I giocatori interpretano aspiranti chef dentro una cucina di un ristorante con l’obiettivo di soddisfare i vari clienti e diventare Executive Chef.
+Il giocatore interpretano aspiranti chef dentro una cucina di un ristorante con l’obiettivo di soddisfare i vari clienti e diventare Executive Chef.
 L’executive Chef  deve guadagnarsi 3 stelle per vincere il gioco.
 
 Scala gerarchica:
@@ -25,10 +25,10 @@ Il gioco dura 10 Serate
 
 
 Il Giudizio viene espresso da 3 tipi di cliente:
-Gerarchia cliente:
-Cliente Gourmet: il suo giudizio vale piu punti
-Cliente Abituale: giudizio importante ma vale meno punti nella scala gerarchica
-Cliente Turista (o affamato): giudizio che vale meno punti
+Gerarchia cliente ognuno giudica in modo diverso:
+Cliente Gourmet: guarda soprattutto correttezza e qualità degli ingredienti
+Cliente Abituale: vuole il piatto sempre uguale a come lo conosce
+Cliente Turista (o affamato): guarda soprattutto il tempo di attesa
 
 
 Carte imprevisto (forse come estensione futura): (non so se e’ il caso di utilizzarle perche vorrei il gioco semplice da gestire)
@@ -41,4 +41,8 @@ Estensioni future:
 Aggiungere fornitori legati alla dispensa
 Aggiungere proprietari del ristorante che possono cambiare i giudizi
 Aggiungere un budget per comprare gli ingredienti
+Multiplayer (piu chef invece che uno)
+
+AI so far 01-12-26
+AI usata come guida per configurazione Gradle, revisione dell'idea di gioco, individuazione delle responsabilità; il codice è scritto da me
 

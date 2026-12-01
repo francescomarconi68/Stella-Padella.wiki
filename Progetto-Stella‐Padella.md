@@ -1,0 +1,44 @@
+Idea Del Gioco
+
+Concetto:
+I giocatori interpretano aspiranti chef dentro una cucina di un ristorante con l’obiettivo di soddisfare i vari clienti e diventare Executive Chef.
+L’executive Chef  deve guadagnarsi 3 stelle per vincere il gioco.
+
+Scala gerarchica:
+La scala gerarchica e’ composta da 4 livelli (estendibili a 6 in caso): Chef de Partie, Sous Chef, Chef de Cuisine, Executive Chef (estendibile a livelli piu bassi con Commis e Lavapiatti).
+
+Come funziona:
+- arriva la comanda: gli chef pescano una carta (o tira un dado) con l’ordine cliente che indica il piatto da cucinare 
+non so se specificare i gusti specifici e i limiti di tempo. Forse solo i limiti di tempo e gli ingredienti a disposizione sono sempre tutti quelli in dispensa
+
+- lo chef va ai fornelli dove usa gli ingredienti che deve decidere lui (e quindi quelli giusti) per cucinare il piatto, messo sotto pressione dal tempo limite
+(si potrebbe anche pensare ad una “carta ingredienti” presente in dispensa che lo chef pesca ma dopo il limite numero ingredienti specificati nel piatto, piu carte si pescano piu lo chef e’ penalizzato).
+
+- Giudizio: 
+una volta impiattato, l’ordine arriva al tavolo dove viene visualizzato, assaggiato e valutato 
+Il giudizio si calcola su una media di 5 Clienti a serata.
+Il gioco dura 10 Serate
+- Successo e prestigio: lo chef sale di ruolo o se e’ gia’ executive chef prende una stella;
+- Successo: lo chef mantiene il suo ruolo;
+- Fallimento: lo chef scende di un ruolo o se Chef de Partie, viene licenziato
+
+
+
+Il Giudizio viene espresso da 3 tipi di cliente:
+Gerarchia cliente:
+Cliente Gourmet: il suo giudizio vale piu punti
+Cliente Abituale: giudizio importante ma vale meno punti nella scala gerarchica
+Cliente Turista (o affamato): giudizio che vale meno punti
+
+
+Carte imprevisto (forse come estensione futura): (non so se e’ il caso di utilizzarle perche vorrei il gioco semplice da gestire)
+- Blackout: bisogna aspettare del tempo per ripristinare l’energia elettrica e i prodotti freschi perdono valore
+- Sabotaggio: uno chef rivale scambia l’ingrediente con un altro (tipo zucchero al posto del sale)
+- ispezione dei Nas: La cucina e’ sporca, perdita di tempo
+
+
+Estensioni future:
+Aggiungere fornitori legati alla dispensa
+Aggiungere proprietari del ristorante che possono cambiare i giudizi
+Aggiungere un budget per comprare gli ingredienti
+

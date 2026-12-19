@@ -13,7 +13,4 @@
 ## D – Dependency Inversion
 
 ## Clean Code
-
-## Test
-
 <!-- Nomi, metodi brevi, commenti che spiegano il contratto e non ripetono il codice, eccezioni "fail fast". -->

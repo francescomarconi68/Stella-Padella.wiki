@@ -1,1 +1,0 @@
-Il comportamento di Abituale è verificato da test JUnit, eseguiti automaticamente da ./gradlew build"

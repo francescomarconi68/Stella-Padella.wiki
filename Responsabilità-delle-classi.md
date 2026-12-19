@@ -17,3 +17,5 @@
 
 ## Note sulle scelte
 <!-- Es. perché Grado è un enum e non una gerarchia di sottoclassi (un oggetto non può cambiare classe). -->
+
+`Piatto` registra i fatti della preparazione senza valutarli; la valutazione è responsabilità dei criteri (Correttezza). Se Piatto rifiutasse gli ingredienti sbagliati, avrebbe due responsabilità e lo chef non potrebbe mai sbagliare.

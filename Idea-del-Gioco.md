@@ -12,19 +12,21 @@ lo chef va ai fornelli dove usa gli ingredienti che deve decidere lui (e quindi 
 
 Giudizio: una volta impiattato, l’ordine arriva al tavolo dove viene visualizzato, assaggiato e valutato Il giudizio si calcola su una media di 5 Clienti a serata. Il gioco dura 30 Serate
 
-Prestigioso: lo chef sale di ruolo o se e’ gia’ executive chef, prende una stella;
+Super: lo chef sale di ruolo o se e’ gia’ executive chef, prende una stella;
 
-Successo: lo chef mantiene il suo ruolo;
+Medio: lo chef mantiene il suo ruolo;
 
-Fallimento: lo chef scende di un ruolo o se Chef de Partie, viene licenziato e finisce il gioco
+Scarso: lo chef scende di un ruolo o se Chef de Partie, viene licenziato e finisce il gioco
 
 Il Giudizio viene espresso da 3 tipi di cliente con gerarchia cliente in cui ognuno giudica in modo diverso:
-Cliente Gourmet: guarda soprattutto correttezza e qualità degli ingredienti
+Cliente Critico: guarda soprattutto correttezza e qualità degli ingredienti
 Cliente Abituale: vuole il piatto che non cambi e che sia sempre come lo conosce
-Cliente Turista (o affamato): guarda soprattutto il tempo di attesa
+Cliente Turista (o affamato): guarda soprattutto il tempo di attesa e la porzione che sia abbondante
 
 Il peso del giudizio dei clienti varia a seconda del cliente:
 Il cliente gourmet ha maggior peso rispetto al cliente turista
+
+Il cliente Abituale memorizza il piatto (es: carbonara) cosi da confrontarlo con quello mangiato precedentemente
 
 Carte imprevisto (forse come estensione futura): (non so se e’ il caso di utilizzarle perche vorrei il gioco semplice da gestire)
 
